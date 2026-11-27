@@ -1,0 +1,5 @@
+# Downloaded by scripts/build.py (25 MB)
+Lexique383.tsv
+# The words removed by hand are kept outside this repository
+exclusions*.json
+__pycache__/
